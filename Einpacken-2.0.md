@@ -1,0 +1,17 @@
+## Präsentkörbe
+
+- mehr Umsatz, höhere Marge, mehr Platzverbrauch auf Tisch
+
+- Weiden Präsentkorb (von Tedi?)
+- mehrere Eigenprodukte als Bundle / Eigenprodukte + Fremdprodukte als Bundle
+* zB Kräuterabstreifer + Pflanzstecker + Kräutersammen + Gutschein Pflanzstecker + Umtauschhinweis Pflanzstecker
+* zB Seifenschale + Seife Förderbereich
+* zB Tasse + Schelehaus Kaffee, Rösterei am Altenmarkt
+* zB lokale Anbieter Genusswelt, Insel Frische, Pommern Regal, Marktschwärmer, meine Landfreu …
+
+### Risiko 
+- MHD, Rückgabe, ggf. Ladenhütter Weitergabe an Behindertemitarbeiter
+###  Risikominimierung 
+- verschiedene Bundles, wenige Bundles
+
+
