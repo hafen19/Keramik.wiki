@@ -10,7 +10,7 @@
 * zB lokale Anbieter Genusswelt, Insel Frische, Pommern Regal, Marktschwärmer, meine Landfreu …
 
 ### Risiko 
-- MHD, Rückgabe, ggf. Ladenhütter Weitergabe an Behindertemitarbeiter
+- MHD, Rückgaberecht, Kommission, ggf. Ladenhütter Weitergabe an Behindertemitarbeiter 
 ###  Risikominimierung 
 - verschiedene Bundles, wenige Bundles
 
