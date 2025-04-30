@@ -1,6 +1,6 @@
 ## Präsentkörbe
 
-- mehr Umsatz, höhere Marge, mehr Platzverbrauch auf Tisch
+- mehr Umsatz, höhere Marge, ********mehr Platzverbrauch auf Tischen********
 
 - Weiden Präsentkorb (von Tedi?)
 - mehrere Eigenprodukte als Bundle / Eigenprodukte + Fremdprodukte als Bundle
